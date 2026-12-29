@@ -7,7 +7,7 @@
 > + **_Autor_**: Curro Bonet-García (fjbonet@uco.es)
 > + **_Duración_**:  1 sesión de 2 horas en clase y otras dos horas en casa.
 
-![portada](https://raw.githubusercontent.com/aprendiendo-cosas/P_biblio_ecologia_ccaa/refs/heads/main/imagenes/portada.jpg)
+![portada](https://raw.githubusercontent.com/aprendiendo-cosas/P_biblio_ecologia_ccaa/2026_2027/imagenes/portada.jpg)
 
 
 
@@ -25,7 +25,7 @@ La finalidad última de esta práctica es aportar al estudiante algunas herramie
 
 
 
-<img src="https://raw.githubusercontent.com/aprendiendo-cosas/P_biblio_ecologia_ccaa/2025_2026/imagenes/yoda.jpg" alt="complejidad" style="zoom:90%;" />
+<img src="https://raw.githubusercontent.com/aprendiendo-cosas/P_biblio_ecologia_ccaa/2026_2027/imagenes/yoda.jpg" alt="complejidad" style="zoom:90%;" />
 
 
 
@@ -33,11 +33,11 @@ Lamentablemente la verdad en sentido estricto no existe (o no es fácil de encon
 
 
 
-<img src="https://raw.githubusercontent.com/aprendiendo-cosas/P_biblio_ecologia_ccaa/2025_2026/imagenes/complejidad.jpg" alt="complejidad" style="zoom:50%;" />
+<img src="https://raw.githubusercontent.com/aprendiendo-cosas/P_biblio_ecologia_ccaa/2026_2027/imagenes/complejidad.jpg" alt="complejidad" style="zoom:50%;" />
 
 
 
-<img src="https://raw.githubusercontent.com/aprendiendo-cosas/P_biblio_ecologia_ccaa/2025_2026/imagenes/verdades.jpg" alt="image" style="zoom:40%;" />
+<img src="https://raw.githubusercontent.com/aprendiendo-cosas/P_biblio_ecologia_ccaa/2026_2027/imagenes/verdades.jpg" alt="image" style="zoom:40%;" />
 
 
 
@@ -64,7 +64,7 @@ En esta sección describimos brevemente cómo se almacena el conocimiento cient�
 
 ### 2.1 Las unidades elementales en las que se almacena el conocimiento
 
-La característica estructural básica de la información científica es que se suele describir en artículos de distinto tipo (científicos, de divulgación, etc.) o en informes científico-técnicos. [Este](https://github.com/aprendiendo-cosas/P_biblio_ecologia_ccaa/raw/refs/heads/main/presentacion/publicaciones.xmind) mapa mental describe las características básicas de esas unidades elementales. El mapa se abre con [Xmind](https://www.xmind.net/). También puedes verlo incrustado a continuación y en [este](https://raw.githack.com/aprendiendo-cosas/P_biblio_ecologia_ccaa/2025_2026/presentacion/publicaciones.html) enlace. 
+La característica estructural básica de la información científica es que se suele describir en artículos de distinto tipo (científicos, de divulgación, etc.) o en informes científico-técnicos. [Este](https://github.com/aprendiendo-cosas/P_biblio_ecologia_ccaa/raw/2026_2027/presentacion/publicaciones.xmind) mapa mental describe las características básicas de esas unidades elementales. El mapa se abre con [Xmind](https://www.xmind.net/). También puedes verlo incrustado a continuación y en [este](https://raw.githack.com/aprendiendo-cosas/P_biblio_ecologia_ccaa/2026_2027/presentacion/publicaciones.html) enlace. 
 
 <iframe
   src="https://aprendiendo-cosas.github.io/P_biblio_ecologia_ccaa/presentacion/publicaciones.html"
@@ -75,7 +75,7 @@ La característica estructural básica de la información científica es que se 
 
 ### 2.2 Formas de acceder al conocimiento científico
 
-En la actualidad todo el conocimiento científico publicado está disponible en internet. Podemos acceder al mismo mediante multitud de buscadores. Pero además, en los últimos años están proliferando las herramientas de inteligencia artificial que nos ayudan a sintentizar información procedente de artículos científicos. En esta práctica usaremos las herramientas que se muestran en el siguiente mapa mental y se describen en esta sección. El mapa se puede descargar en formato xmind desde [este](https://github.com/aprendiendo-cosas/P_biblio_ecologia_ccaa/raw/refs/heads/main/presentacion/acceso_conocimiento.xmind) enlace. 
+En la actualidad todo el conocimiento científico publicado está disponible en internet. Podemos acceder al mismo mediante multitud de buscadores. Pero además, en los últimos años están proliferando las herramientas de inteligencia artificial que nos ayudan a sintentizar información procedente de artículos científicos. En esta práctica usaremos las herramientas que se muestran en el siguiente mapa mental y se describen en esta sección. El mapa se puede descargar en formato xmind desde [este](https://github.com/aprendiendo-cosas/P_biblio_ecologia_ccaa/raw/2026_2027/presentacion/acceso_conocimiento.xmind) enlace. 
 
 <iframe
   src="https://aprendiendo-cosas.github.io/P_biblio_ecologia_ccaa/presentacion/acceso_conocimiento.html"
@@ -138,9 +138,9 @@ Cuando tengas el material anterior, completa [estas](https://script.google.com/m
 
 La siguiente lista muestra fuentes de información generales que servirán para todos los ecosistemas:
 
-+ [*Sierra Nevada. Datos básicos*](https://github.com/aprendiendo-cosas/P_biblio_ecologia_ccaa/raw/2025_2026/biblio/Dossier_OCGSN_2010.pdf). Es el libro del que saqué la idea de generar una ficha tipo para cada ecosistema. En él podréis ver ejemplos y características de los principales ecosistemas de Sierra Nevada.
-+ [*Guía del parque nacional de Sierra Nevada*](https://github.com/aprendiendo-cosas/P_biblio_ecologia_ccaa/raw/2025_2026/biblio/guia-sierra-nevada.pdf). Se trata de una guía oficial de este espacio protegido. Es muy larga, pero en ella podrás ver descripciones detalladas de los ecosistemas que estamos estudiando.
-+ Extracto del libro [*Parque Natural de Sierra Nevada. Paisaje. Flora. Fauna. Itinerarios*](https://github.com/aprendiendo-cosas/P_biblio_ecologia_ccaa/raw/2025_2026/biblio/vegetacion_sierra_nevada.pdf). Es un extracto escaneado del mencionado libro. Describe los principales tipos de ecosistemas usando como marco conceptual las series de vegetación. Este concepto lo estudiaremos más adelante en clase de teoría. 
++ [*Sierra Nevada. Datos básicos*](https://github.com/aprendiendo-cosas/P_biblio_ecologia_ccaa/raw/2026_2027/biblio/Dossier_OCGSN_2010.pdf). Es el libro del que saqué la idea de generar una ficha tipo para cada ecosistema. En él podréis ver ejemplos y características de los principales ecosistemas de Sierra Nevada.
++ [*Guía del parque nacional de Sierra Nevada*](https://github.com/aprendiendo-cosas/P_biblio_ecologia_ccaa/raw/2026_2027/biblio/guia-sierra-nevada.pdf). Se trata de una guía oficial de este espacio protegido. Es muy larga, pero en ella podrás ver descripciones detalladas de los ecosistemas que estamos estudiando.
++ Extracto del libro [*Parque Natural de Sierra Nevada. Paisaje. Flora. Fauna. Itinerarios*](https://github.com/aprendiendo-cosas/P_biblio_ecologia_ccaa/raw/2026_2027/biblio/vegetacion_sierra_nevada.pdf). Es un extracto escaneado del mencionado libro. Describe los principales tipos de ecosistemas usando como marco conceptual las series de vegetación. Este concepto lo estudiaremos más adelante en clase de teoría. 
 
 
 

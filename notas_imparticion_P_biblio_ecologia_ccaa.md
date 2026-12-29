@@ -15,15 +15,12 @@
   
   - Lo que ellos responden:
   
-    - GM1: Reflexiona sobre el método que propuse para recopilar información sobre tu ecosistema. Haz al menos una crítica constructiva al mismo. Es decir, indica cómo podrías mejorarlo.
+    - Mi pregunta: Reflexiona sobre el método que propuse para recopilar información sobre tu ecosistema. Haz al menos una crítica constructiva al mismo. Es decir, indica cómo podrías mejorarlo.
   
-    
-  
-    
-  
-    - GM2: Reflexiona sobre el método que propuse para recopilar información sobre tu ecosistema. Haz al menos una crítica constructiva al mismo. Es decir, indica cómo podrías mejorarlo.
+    - Sus respuestas: Solo contestan dos personas. Y dicen que la práctica resultó útil, pero lo explican con pocos detalles y con poca profundidad. 
   
     
   
 * **Tareas / Ideas para el siguiente curso:**
+  
   - [ ] Mejorar la forma en la que me hacen llegar la información que recopilan. 
